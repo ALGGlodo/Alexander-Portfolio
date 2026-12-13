@@ -18,6 +18,7 @@ import playfulPets from "../assets/PlayfulPets.png";
 import Sour from "../assets/Sour-Up.png";
 import Brutalist from "../assets/brutalist.png"; 
 import Estate from "../assets/marci.png";
+import SariTracker from "../assets/Sari-Sari.png";
 import { ChevronRight } from "lucide-react";
 
 
@@ -25,6 +26,15 @@ function Works() {
 
     const projects = [
 
+        {
+            title: "Marci Metzger - The Ridge Reality Group",
+            image: SariTracker,
+            url: "https://saritracker.netlify.app/",
+            description: "Developed a RESTful API using Node.js and Express.js to handle CRUD operations, integrate PostgreSQL database functionality, and manage workspace-specific inventory, sales, and customer balance records.",
+            languages: ["Vanilla JavaScript", "PostgreSQL", "HTML", "Netlify", "Render", "Node.js", "Express.js", "Neon", "Netlify"],
+            Tools: ["ChatGPT"],
+            status: "Shipped",
+        },
         {
             title: "Marci Metzger - The Ridge Reality Group",
             image: Estate,
